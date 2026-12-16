@@ -32,3 +32,5 @@ This is a visualization that was created from Voyant Tools that shows all of the
 ## Screenshots from Network Navigator
 ![image alt](https://github.com/Quinnjrowe/quinnjrowe.github.io/blob/b132961ce9db5e3fac7d88be8890d70e2add4f49/Screenshot%202026-12-14%20203218.png)
 This is the data that emerge from the netwrok that was created.
+![image alt](https://github.com/Quinnjrowe/quinnjrowe.github.io/blob/1bed7563bf6d9a46023a3f7b36859c2f0dc157e2/Screenshot%202026-12-14%20203320.png)
+Here is the force layout visualization.
