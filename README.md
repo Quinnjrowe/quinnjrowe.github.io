@@ -29,3 +29,4 @@ This is a visualization that was created from Voyant Tools that shows all of the
 17	0.25	back shit played shot day lot damn world yeah big guess dead http hate hell star mod easy gon planetside 
 18	0.25	gaming game rshitpost make pretty playing great times thing story kill man map games edit bottle die left kojima half 
 19	0.25	point kind weapons ass hey duty totally lost missing alien life heist box honk_if_top_comment partner street turns konami children force
+## Screenshots from Network Navigator
