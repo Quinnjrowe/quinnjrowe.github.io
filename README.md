@@ -30,3 +30,5 @@ This is a visualization that was created from Voyant Tools that shows all of the
 18	0.25	gaming game rshitpost make pretty playing great times thing story kill man map games edit bottle die left kojima half 
 19	0.25	point kind weapons ass hey duty totally lost missing alien life heist box honk_if_top_comment partner street turns konami children force
 ## Screenshots from Network Navigator
+![image alt](https://github.com/Quinnjrowe/quinnjrowe.github.io/blob/b132961ce9db5e3fac7d88be8890d70e2add4f49/Screenshot%202026-12-14%20203218.png)
+This is the data that emerge from the netwrok that was created.
