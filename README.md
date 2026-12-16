@@ -36,3 +36,5 @@ This is the data that emerge from the netwrok that was created.
 Here is the force layout visualization.
 ![image alt](https://github.com/Quinnjrowe/quinnjrowe.github.io/blob/3cb27afb0b7fb1a6bc2050d0162ec3d8d1a5ac01/Screenshot%202026-12-14%20203342.png)
 This is a screenshot of the network arc.
+![audio alt](https://github.com/Quinnjrowe/quinnjrowe.github.io/blob/f1233677b4c59aa38fbd8232606f32356a7e371e/DIgital%20History%20Podcast%20Edited(compact).mp3)
+Here is the podcast which get further into the paradata, and process of the experiment.
