@@ -39,3 +39,5 @@ Here is the force layout visualization.
 This is a screenshot of the network arc.
 ![audio alt](https://github.com/Quinnjrowe/quinnjrowe.github.io/blob/f1233677b4c59aa38fbd8232606f32356a7e371e/DIgital%20History%20Podcast%20Edited(compact).mp3)
 Here is the podcast which get further into the paradata, and process of the experiment.
+![audio alt](https://github.com/Quinnjrowe/quinnjrowe.github.io/blob/c309e2e27d93a39480aac523b37fc44cdcc01d31/DIgital%20History%20Podcast%20Unedited.mp3)
+Here is the unedited version of the podcast to see the changes that we made.
