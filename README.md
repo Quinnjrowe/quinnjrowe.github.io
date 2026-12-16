@@ -34,3 +34,5 @@ This is a visualization that was created from Voyant Tools that shows all of the
 This is the data that emerge from the netwrok that was created.
 ![image alt](https://github.com/Quinnjrowe/quinnjrowe.github.io/blob/1bed7563bf6d9a46023a3f7b36859c2f0dc157e2/Screenshot%202026-12-14%20203320.png)
 Here is the force layout visualization.
+![image alt](https://github.com/Quinnjrowe/quinnjrowe.github.io/blob/3cb27afb0b7fb1a6bc2050d0162ec3d8d1a5ac01/Screenshot%202026-12-14%20203342.png)
+This is a screenshot of the network arc.
