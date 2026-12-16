@@ -4,3 +4,5 @@
 This here are a few of the topcis that emerged from Voyant Tools
 ![image alt](https://github.com/Quinnjrowe/quinnjrowe.github.io/blob/92ac99a5d42957197507fc6258fc9d7fee700b67/DIGHISTPICS/Screenshot%202026-12-02%20194742.png)
 Here are some of the main topics that came out of Voyant, as we can see some of it is incomprehensible without further digging. 
+![image alt](https://github.com/Quinnjrowe/quinnjrowe.github.io/blob/cc32d5d1ff581201daca7b977eeced41f20252c7/DIGHISTPICS/Screenshot%202026-12-09%20215352.png)
+Here are topics that came out of a larger corpus that included the subreddit for movies, gaming, anime and comics.
